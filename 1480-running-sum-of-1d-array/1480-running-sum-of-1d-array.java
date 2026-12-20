@@ -1,14 +1,10 @@
 class Solution {
     public int[] runningSum(int[] nums) {
-        int n = nums.length;
-        int[] prefix = new int[n + 1];   
-        for (int i = 0; i < n; i++) {
-            prefix[i + 1] = prefix[i] + nums[i];
+        int[] arr = new int[nums.length];
+        arr[0] = nums[0];
+        for(int i=1; i<nums.length; i++) {
+            arr[i] = nums[i] + arr[i-1];
         }
-        int[] result = new int[n];
-        for (int i = 0; i < n; i++) {
-            result[i] = prefix[i + 1];
-        }
-        return result;
+        return arr;
     }
 }
