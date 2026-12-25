@@ -1,7 +1,6 @@
 class Solution {
     public int vowelConsonantScore(String s) {
         String v = "aeiou";
-        String c = "bcdfghjklmnpqrstvwxyz";
         int vo = 0;
         int co = 0;
         for(int i=0; i<s.length(); i++) {
